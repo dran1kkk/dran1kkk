@@ -1,0 +1,34 @@
+name: Contribution snake
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/snake.yml', 'README.md']
+  schedule:
+    - cron: '17 6 * * *'
+permissions:
+  contents: write
+concurrency: profile-snake
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: dran1kkk
+          outputs: |
+            dist/snake.svg?color_snake=#ed659e&color_dots=#e8eefb,#bae8ff,#85c9fa,#ac94ef,#795bc9
+            dist/dark.svg?palette=github-dark&color_snake=#ff94bf&color_dots=#292939,#475478,#a18cdd,#e2baff,#ffbadf
+      - uses: actions/checkout@v4
+        with:
+          path: profile
+      - run: |
+          mkdir -p profile/assets
+          cp dist/*.svg profile/assets/
+          cd profile
+          sed -i 's|<!-- snake -->|<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark.svg"><img width="100%" src="assets/snake.svg" alt="Contribution snake"></picture>|' README.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/snake.svg assets/dark.svg
+          git diff --cached --quiet || git commit -m "Refresh contribution snake"
+          git push
