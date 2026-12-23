@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 144">
+  <rect x="8" y="9" width="310" height="133" rx="12" fill="#918ac4"/>
+  <rect x="3" y="3" width="310" height="133" rx="12" fill="#24233e" stroke="#46436e" stroke-width="3"/>
+  <path d="M4 39V15Q4 4 15 4H301Q312 4 312 15V39Z" fill="#abdfff"/>
+  <path d="M4 39H312" stroke="#46436e" stroke-width="3"/>
+  <g font-family="monospace" font-weight="bold" fill="#282952"><text x="19" y="29" font-size="20">01 / Wear OS</text><text x="262" y="28" font-size="21">− ×</text>
+  <text x="19" y="81" font-size="29" fill="#fff8ff">wear-web-app</text>
+  <text x="20" y="116" font-size="21" fill="#fff8ff">Java</text>
+  <path d="M266 116l20-20m-18 0h18v18" stroke="#fff8ff" stroke-width="4" fill="none"/></g></svg>
