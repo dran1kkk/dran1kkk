@@ -6,7 +6,7 @@
  
 <img src="rail.gif" width="100%" alt="Прибрежная электричка">
 
-<!-- snake -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark.svg"><img width="100%" src="assets/snake.svg" alt="Contribution snake"></picture>
 
 </div>
 
