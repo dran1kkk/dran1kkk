@@ -1,5 +1,4 @@
 from pathlib import Path
-from base64 import b64encode
 from collections import Counter
 from html import escape
 import json,subprocess,sys
@@ -22,10 +21,6 @@ def mix(color,dark,k):
     return '#'+''.join('%02x'%round(int(base[j:j+2],16)*(1-k)+int(color[j+1:j+3],16)*k) for j in (0,2,4))
 def emit(name,w,h,body):
     (out/(name+'.svg')).write_text(svg(w,h,body),encoding='utf8')
-def frame(name,file,w,h,x,y):
-    data=b64encode(Path(file+'.png').read_bytes()).decode()
-    emit(name,w,h,f'<image x="{-x}" y="{-y}" width="1499" height="1049" preserveAspectRatio="none" xlink:href="data:image/png;base64,{data}"/>')
-frame('coast-chibi','chibi',746,519,752*(i%2),526*(i//2))
 def train(theme,night):
     items=[]
     def rect(x,y,w,h,c):
@@ -72,9 +67,6 @@ for src,bg,fg,accent in [('coast','#f2f6ff','#272955','#7656ba'),('moon','#20233
     accent=highlight if night else pal[0]
     train(src,night)
     activity(src,night)
-    if season=='autumn':
-        data=b64encode(Path('autumn.png').read_bytes()).decode()
-        emit(src+'-original',1536,512,f'<image width="1536" height="1024" y="{-512*night}" xlink:href="data:image/png;base64,{data}"/>')
     body=f'<rect width="760" height="224" rx="24" fill="{bg}"/><g font-family="monospace" fill="{fg}">'
     body+=f'<text x="35" y="66" font-weight="bold" font-size="39" fill="{accent}">'
     for j,c in enumerate('Android · Wear OS · Web'):
@@ -116,8 +108,8 @@ def picture(light,dark,width,alt):
     return f'<a href="#"><picture><source media="(prefers-color-scheme: dark)" srcset="{dark}"><img width="{width}%" src="{light}" alt="{alt}"></picture></a>'
 def pair(tag,width,alt):
     return picture('assets/coast-'+tag+'.svg','assets/moon-'+tag+'.svg',width,alt)
-hero=pair('original',100,'Autumn coast') if i==2 else picture(season+'-day.png',season+'-night.png',100,season.title()+' coast')
-row=pair('info',69,'Android · Wear OS · Web')+' <a href="#"><img width="29%" src="assets/coast-chibi.svg" alt="'+['Shikimori','Mashiro','Shizuka','Rias'][i]+' and cat"></a>'
+hero=picture(season+'-day.webp',season+'-night.webp',100,season.title()+' coast')
+row=pair('info',69,'Android · Wear OS · Web')+' <a href="#"><img width="29%" src="'+season+'-chibi.webp" alt="'+['Shikimori','Mashiro','Shizuka','Rias'][i]+' and cat"></a>'
 readme=Path('README.md')
 old=readme.read_text(encoding='utf8')
 start=old.index('<a href="#">')
