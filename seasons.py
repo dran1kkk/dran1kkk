@@ -80,7 +80,7 @@ cards = [
      '<rect x="6" y="0" width="16" height="32" rx="4"/><rect x="1" y="5" width="26" height="22" rx="7" fill="BG"/><path d="M9 20l5-9 5 9Z"/>'),
     ('Komet-Legacy', 'Dart', 'Komet for older Android', '#f1e8ff', '#32284e', '#9467cc',
      '<circle cx="9" cy="22" r="7"/><path d="M3 18L21 1M14 28L31 11M18 12L28 2"/>'),
-    ('asu', 'HTML', 'Information systems site', '#ffe8ef', '#43283f', '#cd628d',
+    ('sysadmin-course', 'HTML', 'System administration', '#ffe8ef', '#43283f', '#cd628d',
      '<path d="M1 11L16 2L31 11ZM3 29H29M7 15V24M16 15V24M25 15V24"/>')
 ]
 links=[]
@@ -96,7 +96,7 @@ for j,(name,lang,desc,light,dark,tint,icon) in enumerate(cards):
 <g transform="translate(24 19)" stroke="{fg}" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">{icon.replace('BG',bg)}</g>
 <g fill="{fg}" font-family="monospace">
 <text x="68" y="43" font-size="22">{lang}</text>
-<text x="22" y="95" font-size="35" font-weight="bold">{name}</text>
+<text x="22" y="95" font-size="{30 if len(name) > 14 else 35}" font-weight="bold">{name}</text>
 <text x="23" y="132" font-size="22" font-family="Arial,sans-serif">{desc}</text></g>
 <path d="M311 43l21-21m-19 0h19v19" stroke="{fg}" stroke-width="3.5" fill="none"/>
 </g>"""
