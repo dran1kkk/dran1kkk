@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360" height="188" viewBox="0 0 360 188"><defs><clipPath id="panel"><rect width="360" height="188" rx="21"/></clipPath></defs>
+<g clip-path="url(#panel)">
+<rect width="360" height="188" fill="#e7ecf6"/>
+<path fill="#456bb6" opacity=".17" d="M0 172Q75 143 143 164T299 151L360 123V190H0Z"/>
+<path fill="#456bb6" opacity=".26" d="M0 161Q68 184 165 168T360 155V190H0Z"/>
+<g transform="translate(24 19)" stroke="#272955" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"><rect x="6" y="0" width="16" height="32" rx="4"/><rect x="1" y="5" width="26" height="22" rx="7" fill="#e7ecf6"/><path d="M9 20l5-9 5 9Z"/></g>
+<g fill="#272955" font-family="monospace">
+<text x="68" y="43" font-size="22">Java</text>
+<text x="22" y="95" font-size="35" font-weight="bold">WearMath</text>
+<text x="23" y="132" font-size="22" font-family="Arial,sans-serif">Math for Wear OS</text></g>
+<path d="M311 43l21-21m-19 0h19v19" stroke="#272955" stroke-width="3.5" fill="none"/>
+</g></svg>
