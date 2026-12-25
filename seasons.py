@@ -76,7 +76,7 @@ for src,bg,fg,accent in [('coast','#f2f6ff','#272955','#7656ba'),('moon','#20233
     (out/(src+'-info.svg')).write_text(svg(760,224,body),encoding='utf8')
 
 cards = [
-    ('wear-web-app', 'Java', 'Math for Wear OS', '#dbf3ff', '#172f49', '#3785b8',
+    ('WearMath', 'Java', 'Math for Wear OS', '#dbf3ff', '#172f49', '#3785b8',
      '<rect x="6" y="0" width="16" height="32" rx="4"/><rect x="1" y="5" width="26" height="22" rx="7" fill="BG"/><path d="M9 20l5-9 5 9Z"/>'),
     ('Komet-Legacy', 'Dart', 'Komet for older Android', '#f1e8ff', '#32284e', '#9467cc',
      '<circle cx="9" cy="22" r="7"/><path d="M3 18L21 1M14 28L31 11M18 12L28 2"/>'),
