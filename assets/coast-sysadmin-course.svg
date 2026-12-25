@@ -6,7 +6,7 @@
 <g transform="translate(24 19)" stroke="#272955" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"><path d="M1 11L16 2L31 11ZM3 29H29M7 15V24M16 15V24M25 15V24"/></g>
 <g fill="#272955" font-family="monospace">
 <text x="68" y="43" font-size="22">HTML</text>
-<text x="22" y="95" font-size="30" font-weight="bold">sysadmin-course</text>
+<text x="22" y="95" font-size="35" font-weight="bold">sysadmin-course</text>
 <text x="23" y="132" font-size="22" font-family="Arial,sans-serif">System administration</text></g>
 <path d="M311 43l21-21m-19 0h19v19" stroke="#272955" stroke-width="3.5" fill="none"/>
 </g></svg>

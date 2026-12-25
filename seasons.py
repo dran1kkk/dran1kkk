@@ -96,7 +96,7 @@ for j,(name,lang,desc,light,dark,tint,icon) in enumerate(cards):
 <g transform="translate(24 19)" stroke="{fg}" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">{icon.replace('BG',bg)}</g>
 <g fill="{fg}" font-family="monospace">
 <text x="68" y="43" font-size="22">{lang}</text>
-<text x="22" y="95" font-size="{30 if len(name) > 14 else 35}" font-weight="bold">{name}</text>
+<text x="22" y="95" font-size="35" font-weight="bold">{name}</text>
 <text x="23" y="132" font-size="22" font-family="Arial,sans-serif">{desc}</text></g>
 <path d="M311 43l21-21m-19 0h19v19" stroke="{fg}" stroke-width="3.5" fill="none"/>
 </g>"""
