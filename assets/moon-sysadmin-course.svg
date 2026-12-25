@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360" height="188" viewBox="0 0 360 188"><defs><clipPath id="panel"><rect width="360" height="188" rx="21"/></clipPath></defs>
+<g clip-path="url(#panel)">
+<rect width="360" height="188" fill="#352032"/>
+<path fill="#b33f63" opacity=".17" d="M0 172Q75 143 143 164T299 151L360 123V190H0Z"/>
+<path fill="#b33f63" opacity=".26" d="M0 161Q68 184 165 168T360 155V190H0Z"/>
+<g transform="translate(24 19)" stroke="#fff5ff" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"><path d="M1 11L16 2L31 11ZM3 29H29M7 15V24M16 15V24M25 15V24"/></g>
+<g fill="#fff5ff" font-family="monospace">
+<text x="68" y="43" font-size="22">HTML</text>
+<text x="22" y="95" font-size="30" font-weight="bold">sysadmin-course</text>
+<text x="23" y="132" font-size="22" font-family="Arial,sans-serif">System administration</text></g>
+<path d="M311 43l21-21m-19 0h19v19" stroke="#fff5ff" stroke-width="3.5" fill="none"/>
+</g></svg>
